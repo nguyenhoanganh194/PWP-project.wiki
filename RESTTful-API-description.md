@@ -129,7 +129,10 @@ Describe at least one client and one service that could use your Web API. You mu
 
 This API can offer its services to a wide range of applications and clients. Here are some examples of how clients can utilize it:
 Service: A website that uses the API to function. For example, a website can request a list of songs based on certain criteria such as the top 10 songs, and new releases,... Then web server can use this information and represent it to users. Users can also create their own song collection, upload new tracks and provide related track content such as name, singer, genres, and tag,...
-Music recommendation engines: enhancing recommendation engines is not an easy task, it involves ML, NLP, statistical modeling, and so on. But before using all these tools, the engine must ensure a proper method to extract the user data. Such engines can use multiple functionalities of the API as getting top-liked songs genre. Top favorite artists and based on that info querying if such artists uploaded new songs. The different genres are grouped in different playlists and generate similar ones.
+
+Music recommendation engines: Providing accurate enhanced recommendations is not an easy task, it involves ML, NLP, statistical modelling, and so on. But before using all these tools, the engine must ensure a proper method to extract the user data. Such engines can use multiple functionalities of the API to access a user's listening history, playlists, and saved songs through the Spotify Web API. This information can be used to create personalised recommendations based on the user's individual preferences and listening habits.
+Using collaborative filtering techniques to generate recommendations is based on finding the similarities between the music listening habits of different users. Which means that accessing data of other users can be used to identify similar users and generate recommendations based on the predictions of a user preference. 
+
 
 
 
@@ -153,13 +156,22 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 Related work:
-Idea from Spotify API. It is an open API for every to get song information from Spotify. Based on the REST principles for designing web services, the Spotify Web API endpoints return JSON metadata about music artists, albums, and tracks, directly from the Spotify Data Catalogue. Data resources are accessed via standard HTTPS requests in UTF-8 format to an API endpoint. Additionally, it enables developers to control the playback of Spotify content on the user's device and access Spotify Connect. 
+Idea from Spotify API. It is an open API for users to get song information from Spotify. Based on the REST principles for designing web services, the Spotify Web API endpoints return JSON metadata about music artists, albums, and tracks, directly from the Spotify Data Catalogue. Data resources are accessed via standard HTTPS requests in UTF-8 format to an API endpoint. Additionally, it enables developers to control the playback of Spotify content on the user's device and access Spotify Connect. The base URI for all Web API requests is[ https://api.spotify.com/v1](https://api.spotify.com/v1). The Spotify Web API provides the necessary endpoints for any developer to create user applications that provide different services to users who might be registered at Spotify or not.
+
 
 An example of a client service that uses the api is:[ https://record-player.glitch.me/auth](https://record-player.glitch.me/auth)
 The Record Player web app combines the Google Cloud Vision API and the Spotify API where users upload a picture of a record cover, the image will be sent to the Google Vision API, which will guess what it is. The app will then search Spotify using Google’s guess, and give you the first result to play.
 
+The record player client uses the search using a keyword string match endpoint provided by the API. An example request sample would look like:
 
+```http
+GET /v1/search?type=album&include_external=audio HTTP/1.1
+Content-Type: application/json
+Authorization: 
+Host: api.spotify.com
 
+```
+The API return a JSON response with albums, artists, playlists, tracks, shows, episodes or audiobooks with matching keyword strings.
 ---
 
 
