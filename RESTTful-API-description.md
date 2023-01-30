@@ -169,9 +169,11 @@ GET /v1/search?type=album&include_external=audio HTTP/1.1
 Content-Type: application/json
 Authorization: 
 Host: api.spotify.com
-
 ```
+
 The API return a JSON response with albums, artists, playlists, tracks, shows, episodes or audiobooks with matching keyword strings.
+
+
 ---
 
 
