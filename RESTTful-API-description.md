@@ -109,6 +109,7 @@ Uploading
 - Modify information relating to uploaded tracks
 - List information relating to uploaded tracks, artists and albums.
 
+![photo_2023-01-29_20-08-40](https://user-images.githubusercontent.com/61496266/215549483-d07f390d-a412-4dae-8fa9-e0979943f1ed.jpg)
 
 ---
 
