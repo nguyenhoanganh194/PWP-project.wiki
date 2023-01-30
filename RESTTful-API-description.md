@@ -60,7 +60,10 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: *Write your description here*
+:pencil2: The music API is a part of an audio hosting cloud platform that allows you to discover, upload, and store audio content. This API offer services to emerging musicians, or simply music enthusiasts who want to share their song production with people in the same music-loving community. The API can be used by multiple services ranging from other services such as music websites or simple individual blogs.  
+
+The service's architecture has followed the ROA design principles. The user requests the API to retrieve, create, update or delete songs and other related resources. The premise of calling the APIs in this project is that the user has been successfully authorized with the access token. The requests require an access token in the header to prevent vandalizing from outsiders. The API also has a rate limit to protect itself from flooding messages. 
+
 
 ---
 
@@ -89,7 +92,23 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-:pencil2: *Write your text here and draw the diagram*
+:pencil2: With the set of endpoints, users can query requests to interact with Database objects such as artists, albums, and tracks.
+
+Browsing:
+- Search (including criteria filters)
+- Get song metadata
+- Get song lyrics
+- Get artist information (songs, albums, singles, related artists)
+
+Exploring:
+- Get the latest charts (most recent browsing or listening in a month)
+- Get genres or mood playlists.
+
+Uploading
+- Upload/ remove tracks.
+- Modify information relating to uploaded tracks
+- List information relating to uploaded tracks, artists and albums.
+
 
 ---
 
@@ -107,7 +126,10 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: This API can offer its services to a wide range of applications and clients. Here are some examples of how clients can utilize it:
+Service: A website that uses the API to function. For example, a website can request a list of songs based on certain criteria such as the top 10 songs, and new releases,... Then web server can use this information and represent it to users. Users can also create their own song collection, upload new tracks and provide related track content such as name, singer, genres, and tag,...
+Music recommendation engines: enhancing recommendation engines is not an easy task, it involves ML, NLP, statistical modeling, and so on. But before using all these tools, the engine must ensure a proper method to extract the user data. Such engines can use multiple functionalities of the API as getting top-liked songs genre. Top favorite artists and based on that info querying if such artists uploaded new songs. The different genres are grouped in different playlists and generate similar ones.
+
 
 
 
@@ -129,7 +151,10 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 
-:pencil2: *Write your text here*
+:pencil2: Related work:
+Idea from Spotify API. It is an open API for every to get song information from Spotify. Based on the REST principles for designing web services, the Spotify Web API endpoints return JSON metadata about music artists, albums, and tracks, directly from the Spotify Data Catalogue. Data resources are accessed via standard HTTPS requests in UTF-8 format to an API endpoint. Additionally, it enables developers to control the playback of Spotify content on the user's device and access Spotify Connect. 
+
+
 
 ---
 
