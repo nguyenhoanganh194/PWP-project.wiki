@@ -155,6 +155,9 @@ The purpose of this task is to get more familiar with what an API is. This will 
 :pencil2: Related work:
 Idea from Spotify API. It is an open API for every to get song information from Spotify. Based on the REST principles for designing web services, the Spotify Web API endpoints return JSON metadata about music artists, albums, and tracks, directly from the Spotify Data Catalogue. Data resources are accessed via standard HTTPS requests in UTF-8 format to an API endpoint. Additionally, it enables developers to control the playback of Spotify content on the user's device and access Spotify Connect. 
 
+An example of a client service that uses the api is:[ https://record-player.glitch.me/auth](https://record-player.glitch.me/auth)
+The Record Player web app combines the Google Cloud Vision API and the Spotify API where users upload a picture of a record cover, the image will be sent to the Google Vision API, which will guess what it is. The app will then search Spotify using Google’s guess, and give you the first result to play.
+
 
 
 ---
