@@ -91,8 +91,7 @@ This section is important because it outlines the concepts that you will later i
 </details>
 
 ---
-
-With the set of endpoints, users can query requests to interact with Database objects such as artists, albums, and tracks.
+The main concept behind the Music API is to provide a way for developers to access and control audio data and functionality. The API allows developers to build their own applications and services that interact with the audio library database, such as music streaming apps, playlist generators, and recommendation engines. With the set of endpoints, users can query requests to interact with Database objects such as artists, albums, and tracks.
 
 Browsing:
 - Search (including criteria filters)
