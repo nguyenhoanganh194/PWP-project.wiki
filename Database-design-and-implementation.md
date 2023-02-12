@@ -94,9 +94,30 @@ Playlist: The Playlist model represents a user's playlist.
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|Integer|Positive|Playlist ID|Unique|PK| 
-|tittle|string(64)|Alphanumeric|Tittle|Not null|| 
-|date_created|string(64)|Date created|Password|Not null|| 
 |user_id|Integer|Positive|User ID|Unique|FK| 
+|tittle|string(64)|Alphanumeric|Tittle|Not null|| 
+|date_created|string(64)|Format: yyyy-mm-dd hh:mm:ss|Date created|Not null|| 
+
+
+Song: The Song model represents a song.
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|Integer|Positive|Song ID|Unique|PK| 
+|tittle|string(64)|Alphanumeric|Tittle|Not null|| 
+|directory|string(256)|Alphanumeric|Directory|Not null|| 
+|genre|string(19)|Alphanumeric|Genre|Not null|| 
+|duration|Interger|Positive|Duration in second|Not null|| 
+
+Playlist_track: The Playlist_track model represents a list of songs in a playlist.
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|playlist_id|Integer|Positive|Play listID|Unique|FK| 
+|song_id|Integer|Positive|Song ID|Unique|FK| 
+|track_number|Interger|Positive|Order of song in playlist|Not null|| 
 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
