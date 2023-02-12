@@ -116,7 +116,7 @@ Playlist_track: The Playlist_track model represents a list of songs in a playlis
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|playlist_id|Integer|Positive|Play listID|Unique|FK| 
+|playlist_id|Integer|Positive|Play list ID|Unique|FK| 
 |song_id|Integer|Positive|Song ID|Unique|FK| 
 |track_number|Interger|Positive|Order of song in playlist|Not null|| 
 
