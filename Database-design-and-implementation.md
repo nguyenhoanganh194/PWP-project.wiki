@@ -31,7 +31,7 @@ In this section you must implement:
 </details>
 
 ---
-![Screenshot 2023-02-12 210159](https://user-images.githubusercontent.com/61496266/218331404-145a80fc-c805-497d-966c-74b325145620.png)
+
 
 <details>
 <summary>
@@ -79,15 +79,21 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 ---
 
 :pencil2: *The table can have the following structure*
+User:
+
+The User model represents a user, this is use to store the login credential information of users.
+
+
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|id|Integer|Positive|User ID|Unique|PK| 
+|user_name|string(64)|Alphanumeric|Username|Not null|| 
+|password|string(64)|MD5 hash|Password|Not null|| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
+![Screenshot 2023-02-12 210725](https://user-images.githubusercontent.com/61496266/218331708-734da250-8a0b-44d1-9cbc-1f1f6e3f35b7.png)
 
 ---
 
