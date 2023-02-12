@@ -189,7 +189,7 @@ The API return a JSON response with albums, artists, playlists, tracks, shows, e
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Propose API idea, discuss with team members and update the wiki page| Tram Nguyen| 3 hours| 
+|Propose API idea, discuss with team members and update the wiki page| Tram Nguyen| 4 hours| 
 |||| 
 |||| 
 |||| 
