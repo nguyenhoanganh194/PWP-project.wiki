@@ -79,11 +79,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 ---
 
 :pencil2: *The table can have the following structure*
-User:
-
-The User model represents a user, this is use to store the login credential information of users.
-
-
+User: The User model represents a user, this is use to store the login credential information of users.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -91,6 +87,17 @@ The User model represents a user, this is use to store the login credential info
 |id|Integer|Positive|User ID|Unique|PK| 
 |user_name|string(64)|Alphanumeric|Username|Not null|| 
 |password|string(64)|MD5 hash|Password|Not null|| 
+
+Playlist: The Playlist model represents a user's playlist.
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|Integer|Positive|Playlist ID|Unique|PK| 
+|tittle|string(64)|Alphanumeric|Tittle|Not null|| 
+|date_created|string(64)|Date created|Password|Not null|| 
+|user_id|Integer|Positive|User ID|Unique|FK| 
+
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 ![Screenshot 2023-02-12 210725](https://user-images.githubusercontent.com/61496266/218331708-734da250-8a0b-44d1-9cbc-1f1f6e3f35b7.png)
