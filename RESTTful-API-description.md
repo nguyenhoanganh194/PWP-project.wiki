@@ -60,10 +60,21 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-The music API is a part of an audio hosting cloud platform that allows you to discover, upload, and store audio content. This API offer services to emerging musicians, or simply music enthusiasts who want to share their song production with people in the same music-loving community. The API can be used by multiple services ranging from other services such as music websites or simple individual blogs.  
+The music playlist management API is a part of an audio hosting cloud platform that allows you to share (discover, upload, and store) audio content, which offers services to emerging musicians, or simply music enthusiasts who want to share their song production with people in the same music-loving community. This API exposes a set of endpoints is mainly focusing on managing song playlists for user. Thus, user is allowed to perform actions as create playlists, add song tracks to playlists, deleting track or playlists, retrieving playlist information.
 
-The service's architecture has followed the ROA design principles. The user requests the API to retrieve, create, update or delete songs and other related resources. The premise of calling the APIs in this project is that the user has been successfully authorized with the access token. The requests require an access token in the header to prevent vandalizing from outsiders. The API also has a rate limit to protect itself from flooding messages. 
+Data models:
+- Playlists (playlist_id, playlist attributes such as title, creator, description, song list, playlist order, ...)
+- Song (song_id, song attributes such as title, artist, album, genre, duration, music file, metadata...)
 
+Technology stack: 
+- Flask framework for building the API in Python
+- SQLite or PostgrSQL for sotring the data
+
+The service's architecture has followed the ROA design principles. The premise of calling the APIs in this project is that the user has come through the authentication and authorization mechanism. This helps to differtiate the level between user (who can perform specific actions) and admin (who have the ability to perform all actions). Determining who is allowed to access the API and what they are allowed to do in order to prevent the vandalizing from outsiders. The API also has a rate limit to protect itself from flooding messages. 
+
+The follwing shows the ovweview of the system
+
+**MISSING DIAGRAM**
 
 ---
 
@@ -91,24 +102,27 @@ This section is important because it outlines the concepts that you will later i
 </details>
 
 ---
-The main concept behind the Music API is to provide a way for developers to access and control audio data and functionality. The API allows developers to build their own applications and services that interact with the audio library database, such as music streaming apps, playlist generators, and recommendation engines. With the set of endpoints, users can query requests to interact with Database objects such as artists, albums, and tracks.
+The main concept behind the playlist managment API is to provide a simple programmatic interface allowed developer to interact with a database of songs and playlists. The API is designed to offer a flexible and conveinient way for user to manage playlists and songs ((creating, retrieving, updating, and deleting playlists and associated songs), without worrying about the underlying infracstructure or data storage. With the set of endpoints, users can query HTTP requests and receive responses in a JSON format in return. 
 
-Browsing:
-- Search (including criteria filters)
-- Get song metadata
-- Get song lyrics
-- Get artist information (songs, albums, singles, related artists)
+The API communicates with a backend database to store and retrieve playlists and songs data. The database schema facilitates efficient organizing and storing, as well as fast querying data.
 
-Exploring:
-- Get the latest charts (most recent browsing or listening in a month)
-- Get genres or mood playlists.
+Data validation is performed to ensure that the data being stored in database is valid and consistent. For example, a validation for song existence within database before being added to a playlist. A playlist name has a validation to check if empty and have a valid length.
 
-Uploading
-- Upload/ remove tracks.
-- Modify information relating to uploaded tracks
-- List information relating to uploaded tracks, artists and albums.
 
-![photo_2023-01-29_20-08-40](https://user-images.githubusercontent.com/61496266/215549483-d07f390d-a412-4dae-8fa9-e0979943f1ed.jpg)
+GET:
+- get a playlist: return a list of files in a saved playlist
+- get playlists: returns all playlists a user is allowed to play
+
+POST:
+- create playlist: create a playlist in a user’s library
+
+PATCH
+- update playlist: Update a saved playlist (Only the owner of a playlist is allowed to perform this request)
+
+DELETE:
+- delete playlist: Delete a saved playlist in a user’s library
+
+**MISSING DIAGRAM**
 
 ---
 
@@ -126,13 +140,13 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ---
 
-This API can offer its services to a wide range of applications and clients. Here are some examples of how clients can utilize it:
-Service: A website that uses the API to function. For example, a website can request a list of songs based on certain criteria such as the top 10 songs, and new releases,... Then web server can use this information and represent it to users. Users can also create their own song collection, upload new tracks and provide related track content such as name, singer, genres, and tag,...
+User or service requires playlist functionality in their music-related activities can benefit from music playlist management API:
 
-Music recommendation engines: Providing accurate enhanced recommendations is not an easy task, it involves ML, NLP, statistical modelling, and so on. But before using all these tools, the engine must ensure a proper method to extract the user data. Such engines can use multiple functionalities of the API to access a user's listening history, playlists, and saved songs through the Spotify Web API. This information can be used to create personalised recommendations based on the user's individual preferences and listening habits.
-Using collaborative filtering techniques to generate recommendations is based on finding the similarities between the music listening habits of different users. Which means that accessing data of other users can be used to identify similar users and generate recommendations based on the predictions of a user preference. 
+- Music app developers:
+Developer can integrate this API set into music apps that offer playlist functionality, such as creating, editting, and managing playlists, including adding, removing, and reordering song.
 
-
+- Music streaming platforms:
+Streaming music platform can use API to let users performing playlist functionalities. Further, the platform can develop a recommendation engine based on the users's listening habits and preferences.
 
 
 
