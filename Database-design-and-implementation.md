@@ -85,7 +85,7 @@ User: The User model represents a user, this is use to store the login credentia
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|Integer|Positive|User ID|Unique|PK| 
-|user_name|string(64)|Alphanumeric|Username|Not null|| 
+|user_name|string(64)|Alphanumeric|Username|Not null, Unique|| 
 |password|string(64)|MD5 hash|Password|Not null|| 
 
 Playlist: The Playlist model represents a user's playlist.
