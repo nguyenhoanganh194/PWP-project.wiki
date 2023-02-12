@@ -162,7 +162,7 @@ Playlist_track: The Playlist_track model represents a list of songs in a playlis
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+||Anh Nguyen Hoang| 5h| 
 |||| 
 |||| 
 |||| 
