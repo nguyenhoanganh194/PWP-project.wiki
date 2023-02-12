@@ -31,6 +31,7 @@ In this section you must implement:
 </details>
 
 ---
+![Screenshot 2023-02-12 210159](https://user-images.githubusercontent.com/61496266/218331404-145a80fc-c805-497d-966c-74b325145620.png)
 
 <details>
 <summary>
