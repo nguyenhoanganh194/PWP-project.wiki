@@ -163,7 +163,7 @@ Playlist_track: The Playlist_track model represents a list of songs in a playlis
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 ||Anh Nguyen Hoang| 5h| 
-|||| 
+||Tram Nguyen| 1h| 
 |||| 
 |||| 
 |||| 
