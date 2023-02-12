@@ -70,9 +70,9 @@ Technology stack:
 - Flask framework for building the API in Python
 - SQLite or PostgrSQL for sotring the data
 
-The service's architecture has followed the ROA design principles. The premise of calling the APIs in this project is that the user has come through the authentication and authorization mechanism. This helps to differtiate the level between user (who can perform specific actions) and admin (who have the ability to perform all actions). Determining who is allowed to access the API and what they are allowed to do in order to prevent the vandalizing from outsiders. The API also has a rate limit to protect itself from flooding messages. 
+The service's architecture has followed the ROA design principles. The premise of calling the APIs in this project is that the user has come through the authentication and authorization mechanism. This helps to differentiate the level between user (who can perform specific actions) and admin (who have the ability to perform all actions). Determining who is allowed to access the API and what they are allowed to do in order to prevent the vandalizing from outsiders. The API also has a rate limit to protect itself from flooding messages. 
 
-The follwing shows the ovweview of the system
+The following shows the overview of the system:
 
 **MISSING DIAGRAM**
 
@@ -122,7 +122,7 @@ PATCH
 DELETE:
 - delete playlist: Delete a saved playlist in a user’s library
 
-**MISSING DIAGRAM**
+![image](https://user-images.githubusercontent.com/118316301/218332526-90dea506-140d-49ba-a69c-5c7abb5e56cb.png)
 
 ---
 
