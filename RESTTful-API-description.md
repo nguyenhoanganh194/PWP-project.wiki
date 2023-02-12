@@ -72,10 +72,6 @@ Technology stack:
 
 The service's architecture has followed the ROA design principles. The premise of calling the APIs in this project is that the user has come through the authentication and authorization mechanism. This helps to differentiate the level between user (who can perform specific actions) and admin (who have the ability to perform all actions). Determining who is allowed to access the API and what they are allowed to do in order to prevent the vandalizing from outsiders. The API also has a rate limit to protect itself from flooding messages. 
 
-The following shows the overview of the system:
-
-**MISSING DIAGRAM**
-
 ---
 
 
