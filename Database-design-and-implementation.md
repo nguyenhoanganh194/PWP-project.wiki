@@ -79,6 +79,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 ---
 
 :pencil2: *The table can have the following structure*
+
 User: The User model represents a user, this is use to store the login credential information of users.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
