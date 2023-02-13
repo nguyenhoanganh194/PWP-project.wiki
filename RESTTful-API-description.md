@@ -191,6 +191,6 @@ The API return a JSON response with albums, artists, playlists, tracks, shows, e
 |:------: |:----------:|:----------------:|
 |Propose API idea, discuss with team members and update the wiki page| Tram Nguyen| 4 hours| 
 |Propose API idea, discuss with team members and update the wiki page| Anh Nguyen Nguyen| 4 hours| 
-|||| 
+|Brain storming, and wiki page updates| Tarek Ali| 3 hours| 
 |||| 
 |||| 
