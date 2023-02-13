@@ -78,7 +78,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ---
 
-:pencil2: *The table can have the following structure*
+The database consists of four different models used to store different users, and linking them to the songs they uploaded. the database also stores different playlists with the songs included in them. 
 
 User: The User model represents a user, this is use to store the login credential information of users.
 
@@ -121,7 +121,7 @@ Playlist_track: The Playlist_track model represents a list of songs in a playlis
 |track_number|Interger|Positive|Order of song in playlist|Not null|| 
 
 
-:pencil2: *Do not forget to include a diagram presenting the relations*
+
 ![Screenshot 2023-02-12 210725](https://user-images.githubusercontent.com/61496266/218331708-734da250-8a0b-44d1-9cbc-1f1f6e3f35b7.png)
 
 ---
