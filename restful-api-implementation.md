@@ -138,7 +138,7 @@ In this section it is your responsibility that your API handles requests correct
 </details>
 
 ---
-:pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on which are the main errors you have solved thanks to the functional tests.*
+:pencil2: 
 
 ---
 
@@ -157,8 +157,10 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 ---
 
-:pencil2: *Write your text here*
-
+:pencil2: 
+The API offers an interface where GET, POST, PUT, and DELETE methods behave consistently with all resources.
+All resources are connected to each other with hypermedia links.
+The API is also stateless, no session-related data is stored on the server and all needed data is sent with each request.
 ---
 
 ## Extras
@@ -186,7 +188,13 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: 
+There are 4 converters used in this project.
+-Converter for user resource
+-Converter for track resource
+-Converter for playlist resource
+-Converter for playlist_track resource
+They are mainly used to fast convert id to object and raise NotFound to avoid repetitive code.
 
 ---
 
@@ -203,7 +211,8 @@ Write a short description of your JSON schemas, including key decision making fo
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: 
+Scheme validation to ensure that the data from clients is in the correct format. The key decision is to ensure they have filled every required field.
 
 ---
 
@@ -237,14 +246,15 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2:
+Only user resource has authentication. This is to ensure that only those who have an admin key can create new users and the user is only allowed to modify or delete his/her user account.
 
 ---
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+||Anh Nguyen Hoang|2 days| 
 |||| 
 |||| 
 |||| 
