@@ -80,7 +80,11 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-:pencil2: *Write here your text*
+:pencil2: 
+I learned about the REST API principles: How to make it simple, use the HTTP verbs correctly, how to make meaningful URLs, consistent data formats, authentication and caching data. This help me further understand how other REST API application work and can build one for myself.
+
+I also learned about flask, pytest, wrapper, converter,...
+
 ---
 
 
@@ -100,7 +104,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: I think this project is mainly done by me, Anh Nguyen. Although it is not very time-consuming because I have some basic knowledge of python and flask, it still took a lot of time. I also could not push the project to go far, some details ex function description,... are poor.
 
 ---
 
@@ -120,13 +124,13 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: I think this course teach me a lot of things. And I believe the knowledge from this course can help me in the industry. About the exercises, I believed this is the great part of the course. You can do the homework yourself and get results immediately without needing help from the teacher.
 ---
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+||Anh Nguyen| 1h| 
 |||| 
 |||| 
 |||| 
