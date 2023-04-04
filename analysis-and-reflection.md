@@ -55,7 +55,12 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
+:pencil2: 
+Resource in the API can be extended to have more filed.
+For example:\\ Track resource can have comments, rating, ...\\
+
+
+Playlist can also ha
 
 ---
 
