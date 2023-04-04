@@ -52,13 +52,19 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 ---
 
-:pencil2: *List your resources here. You can use the table below for listing resources. You can also list unimplemented resources if you think they are worth mentioning*
+:pencil2: 
+All designed resources are implemented.
 
-|  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
-|:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
-
+|         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
+|:------: |:------:|:-----:|:-------:|:------:|:--------:|
+|User collection|X|||X|| 
+|User item|X|X|||X|  
+|Playlist collection|X|||X||  
+|Playlist item|X|X|||X|   
+|Track collection|X|||X|| 
+|Track item|X|X|||X|  
+|Playlist track collection|X|||X|| 
+|Playlist track item|X|X|||X|  
 ---
 
 ## Basic implementation
