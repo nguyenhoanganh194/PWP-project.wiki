@@ -62,7 +62,8 @@ Include a state diagram of your application, with all the application states. Ea
 
 ---
 
-:pencil2: *Draw here your state machine diagram*
+:pencil2: 
+![Hypermedia drawio](https://user-images.githubusercontent.com/61496266/229778781-2ebe5871-4914-41ed-98d8-fd6b6e9ab6cc.png)
 
 ---
 
@@ -98,7 +99,7 @@ For all resources you must cover:
 ---
 
 
-:pencil2: <em>Put the link to your API documentation here</em>
+:pencil2: <em>This is the link to yaml file: <a href="https://github.com/nguyenhoanganh194/PWP-project/blob/main/playlistmanager/static/playlistmanager.yaml">yaml file</a> 
 
 
 ---
