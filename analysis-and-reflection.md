@@ -56,11 +56,11 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 :pencil2: 
-Resource in the API can be extended to have more filed.
-For example:\\ Track resource can have comments, rating, ...\\
+For resources, I personally think that I can further improve it by extent the resources and creating more resources.
 
+For example: Each track can have a rating, comments from other users, and link to download. Playlists can also have ratings and comments. 
 
-Playlist can also ha
+For security, for now, I only implement authorization for user resource. I think that I should implement it for other resources such as playlists, tracks, playlist tracks,...
 
 ---
 
