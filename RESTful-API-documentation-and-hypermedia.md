@@ -100,7 +100,7 @@ For all resources you must cover:
 
 
 :pencil2: <em>This is the link to yaml file: <a href="https://github.com/nguyenhoanganh194/PWP-project/blob/main/playlistmanager/static/playlistmanager.yaml">yaml file</a> 
-
+A swagger UI also is served in the project on the index page.
 
 ---
 
@@ -118,7 +118,9 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 
 ---
 
-:pencil2: <em>Write your text here </em>
+:pencil2:
+I used JSON content type because it is more convenient and widely used in REST API applications. The relation link defined needs to explain in detail about the resource and errors that can be happened.
+To achieve connectedness, every resource in API has API documentation. They can provide clear and concise information on how to use the API. The API itself also follows the standard rules for API ( GET, POST, PUT, and DELETE to perform various operations on resources, error codes)
 
 
 ---
@@ -126,7 +128,7 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+||Anh Nguyen Hoang| 2 day| 
 |||| 
 |||| 
 |||| 
