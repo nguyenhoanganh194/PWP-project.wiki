@@ -59,8 +59,12 @@ You must provide a description of the application. You must clarify which are th
 </details>
 
 ---
-:pencil2: *Write here your application description*
+Our client application is generally inspired by the very famous Spotify Wrapped client were it provides a user interface to check all the users playlists and the tracks associated with it, it also provides other cool features such as comparing your listening activity to another user and measure the similarity, the user can also use it to add other tracks liked into their playlists.
 
+the API is mainly used for: 
+* providing user playlists
+* providing users tracks
+* adding new tracks to user playlist
 ---
 
 ### Functional requirements
@@ -82,6 +86,12 @@ Provide a use case diagram of your application. For each case, specify which is 
 
 :pencil2: *Draw your diagram here including a discussion of use cases*
 
+![1](https://user-images.githubusercontent.com/38886989/235522538-55c96bb0-014f-4f56-ad04-c64d32f2f6c5.JPG)
+
+the user have multiple use cases following a linear progress:  
+* checking the playlists data : PlaylistCollection
+* checking the tracks data : PlaylistTrackCollection
+* adding new tracks to playlist : Track Collection, PlaylistTrackCollection
 ---
 
 
