@@ -104,7 +104,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: I think this project is mainly done by me, Anh Nguyen. Although it is not very time-consuming because I have some basic knowledge of python and flask, it still took a lot of time. I also could not push the project to go far, some details ex function description,... are poor.
+:pencil2: 
 
 ---
 
