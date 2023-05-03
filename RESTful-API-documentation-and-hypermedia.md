@@ -59,11 +59,12 @@ Include a state diagram of your application, with all the application states. Ea
 </bloquote>
 
 </details>
+![Hypermedia drawio](https://user-images.githubusercontent.com/61496266/235868790-5d7c40fb-3f2f-4626-a514-e6c041a090c4.png)
 
 ---
 
 :pencil2: 
-![Hypermedia drawio](https://user-images.githubusercontent.com/61496266/229778781-2ebe5871-4914-41ed-98d8-fd6b6e9ab6cc.png)
+
 
 ---
 
