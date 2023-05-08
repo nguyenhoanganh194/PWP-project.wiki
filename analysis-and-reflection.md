@@ -90,7 +90,9 @@ I learned about the REST API principles: How to make it simple, use the HTTP ver
 
 I also learned about flask, pytest, wrapper, converter,...
 
-one think i would have done differently is adding more attributes to the database models because it would make a room for developing better clients with more functionalities. 
+one thing i would have done differently is adding more attributes to the database models because it would make a room for developing better clients with more functionalities. 
+
+
 ---
 
 
@@ -113,6 +115,7 @@ Comment where you encountered the main difficulties while doing your project wor
 :pencil2: 
 
 Although that sort of goes against the course philosophy but personally i don't think that hyper media controls are always a good strategy to follow while developing your client, i think they are extremely helpful in automated clients but in other cases using hard coded URIs can be more convenient and even faster. 
+
 ---
 
 ## Comments about the course
@@ -132,6 +135,7 @@ Make sincere comments about the course. How this course could be improved? What 
 ---
 
 :pencil2: I think this course teach me a lot of things. And I believe the knowledge from this course can help me in the industry. About the exercises, I believed this is the great part of the course. You can do the homework yourself and get results immediately without needing help from the teacher.
+
 ---
 
 ## Resources allocation
