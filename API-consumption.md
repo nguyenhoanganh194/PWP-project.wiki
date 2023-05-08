@@ -284,8 +284,8 @@ a simple scenario of our architecture would be as follows:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-||Tarek Ali| 5 days| 
-||Anh Nguyen Hoang|15 hours| 
+||Tarek Ali| 4 days| 
+||Anh Nguyen Hoang|2 days| 
 |||| 
 |||| 
 |||| 
