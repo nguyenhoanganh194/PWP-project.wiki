@@ -59,12 +59,23 @@ You must provide a description of the application. You must clarify which are th
 </details>
 
 ---
-Our client application is generally inspired by the very famous Spotify Wrapped client were it provides a user interface to check all the users playlists and the tracks associated with it, it also provides other cool features such as comparing your listening activity to another user and measure the similarity, the user can also use it to add other tracks liked into their playlists.
+Our client application draws inspiration from the widely popular Spotify Wrapped client, offering a simple and intuitive user interface that allows users to access their playlists and associated tracks. The application also provides a range of exciting features, such as the ability to compare listening activity with another user and measure similarity score, as well as to add favorite tracks from other users to playlists or receive recommended songs based on your saved music and playlists.
+The API serves a few primary functions: 
+* providing user playlists.
+* providing users tracks.
+* adding new tracks to user playlist.
+* providing user data to Auxiliary service.
 
-the API is mainly used for: 
-* providing user playlists
-* providing users tracks
-* adding new tracks to user playlist
+|         | **display user playlists**|**display user tracks**|**adding new tracks to user playlist**|**providing user data to Auxiliary service**|
+|:------: |:------:|:-----:|:-------:|:------:|
+|User collection|X|||X|
+|User item|X|||X|
+|Playlist collection|X|||| 
+|Playlist item|X||||  
+|Track collection|||X|| 
+|Track item|||X|| 
+|Playlist track collection||X|X|| 
+|Playlist track item||X|X||  
 ---
 
 ### Functional requirements
