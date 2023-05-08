@@ -62,6 +62,11 @@ For example: Each track can have a rating, comments from other users, and link t
 
 For security, for now, I only implement authorization for user resource. I think that I should implement it for other resources such as playlists, tracks, playlist tracks,...
 
+For the client application: 
+
+* I can work on enhancing the user experience because as i started working i didn't fully have a clear idea on how i will make use of the resources i have but now i understand better so i can make the user experience more smooth.
+* The auxiliary service generates recommendations based only on artist names and from a pre populated data sheet, which is not very effecient. using a machine learning approach and larger data set can yield better results
+
 ---
 
 ## Lessons learnt
@@ -85,6 +90,7 @@ I learned about the REST API principles: How to make it simple, use the HTTP ver
 
 I also learned about flask, pytest, wrapper, converter,...
 
+one think i would have done differently is adding more attributes to the database models because it would make a room for developing better clients with more functionalities. 
 ---
 
 
@@ -106,6 +112,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 :pencil2: 
 
+Although that sort of goes against the course philosophy but personally i don't think that hyper media controls are always a good strategy to follow while developing your client, i think they are extremely helpful in automated clients but in other cases using hard coded URIs can be more convenient and even faster. 
 ---
 
 ## Comments about the course
@@ -130,8 +137,8 @@ Make sincere comments about the course. How this course could be improved? What 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-||Anh Nguyen| 1h| 
-|||| 
+||Anh Nguyen| 1 hour| 
+||Tarek Ali| 1 hour| 
 |||| 
 |||| 
 |||| 
