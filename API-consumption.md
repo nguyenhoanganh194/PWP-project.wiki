@@ -214,6 +214,9 @@ You must provide a description of the service. You must clarify which are the go
 
 :pencil2: *Write your description here*
 
+Our service functions as a straightforward recommendation engine, leveraging the main API to extract track data from a specific user and generate personalized recommendations based on the artists they frequently listen to through searching a csv file prepopulated with the most streamed artists and their music extracted from Spotify. While our recommendation engine is not overly complex, it demonstrates the main idea well and is suitable for the course scope, it strikes a balance between functionality and ease of use. Many recommendation engines rely heavily on machine learning and complex algorithms and they are always updated with new techniques everyday unlike the playlist manager API which doesn't require constant upgrades all the time so we have opted to separate the recommendation engine from the playlist manager, as these two serve distinct purposes and require different approaches to implementation. we wanted to keep the playlist manager lightweight and focused.
+
+
 ---
 
 ### Functional requirements
@@ -226,6 +229,7 @@ You must provide a description of the service. You must clarify which are the go
 <bloquote>
 Provide a diagram that shows how the service communicates with other parts in the ecosystem.
 
+
 </bloquote>
 
 </details>
@@ -234,6 +238,13 @@ Provide a diagram that shows how the service communicates with other parts in th
 
 :pencil2: *Put your diagram here*
 
+![image](https://user-images.githubusercontent.com/38886989/236888479-b0328cc9-fa95-431b-963c-6bcaac845749.png)
+
+a simple scenario of our architecture would be as follows:
+* the client sends the user name to the service
+* the service sends multiple requests following the hyper media controls to the Main API to extract user track data
+* the service performs the needed calculations to generate the recommendations
+* the service sends the recommendations data to the client
 ---
 ## Auxiliary service implementation
 
@@ -273,8 +284,8 @@ Provide a diagram that shows how the service communicates with other parts in th
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+||Tarek Ali| 5 days| 
+||Anh Nguyen Hoang|15 hours| 
 |||| 
 |||| 
 |||| 
