@@ -255,7 +255,7 @@ Only user resource has authentication. This is to ensure that only those who hav
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 ||Anh Nguyen Hoang|2 days| 
-|||| 
+||Tarek Ali|10 hours| 
 |||| 
 |||| 
 
