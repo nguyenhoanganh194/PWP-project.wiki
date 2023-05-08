@@ -97,12 +97,17 @@ Provide a use case diagram of your application. For each case, specify which is 
 
 :pencil2: *Draw your diagram here including a discussion of use cases*
 
-![1](https://user-images.githubusercontent.com/38886989/235522538-55c96bb0-014f-4f56-ad04-c64d32f2f6c5.JPG)
+![use case](https://user-images.githubusercontent.com/38886989/236842137-1414067e-6d45-4693-8d5c-9b757b594f26.JPG)
+
+
+
 
 the user have multiple use cases following a linear progress:  
-* checking the playlists data : PlaylistCollection
-* checking the tracks data : PlaylistTrackCollection
-* adding new tracks to playlist : Track Collection, PlaylistTrackCollection
+* Checking the playlists data : PlaylistCollection, PlaylistItem
+* Checking the tracks data : PlaylistTrackCollection, PlaylistTrackItem
+* Adding new tracks to playlist : TrackCollection, TrackItem, PlaylistTrackCollection, PlaylistTrackItem
+* Display recommended music: UserCollection, UserItem
+
 ---
 
 
@@ -123,6 +128,7 @@ Draw a diagram of the client layout. Students can use any software they want to 
 ---
 
 :pencil2: *Add your diagrams here*
+![untitled_page](https://user-images.githubusercontent.com/38886989/236866178-361ad173-da10-4a9f-8c6b-1a6018ccce1c.png)
 
 ---
 
@@ -143,7 +149,8 @@ Draw the screen workflow of your client (which are the possible screens that you
 ---
 
 :pencil2: *Add your diagrams here*
-![untitled_page](https://user-images.githubusercontent.com/38886989/235527640-9cd17431-7e2f-45f7-b535-19b7d5994dc9.png)
+
+![image](https://user-images.githubusercontent.com/38886989/236868334-4f99a16a-135f-474e-9dba-a35088502352.png)
 
 ## Client implementation
 
@@ -177,11 +184,9 @@ Draw the screen workflow of your client (which are the possible screens that you
 ---
 
 :pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
-![2](https://user-images.githubusercontent.com/38886989/235524979-c47bc7f6-2680-4868-984e-67bdb1466bed.JPG)
-![2](https://user-images.githubusercontent.com/38886989/235525003-86766a98-dcd1-4ba4-b608-cb40c6f35803.JPG)
-![3](https://user-images.githubusercontent.com/38886989/235525029-dd38554f-ab9d-4d42-b1bc-ea8e8c748b8b.JPG)
-![4](https://user-images.githubusercontent.com/38886989/235525043-5e814e62-0e1f-458b-b877-55ab4dfde406.JPG)
-![5](https://user-images.githubusercontent.com/38886989/235525058-ab2a9cd7-9b0f-4da7-982d-2023ade0b225.JPG)
+![Slide1](https://user-images.githubusercontent.com/38886989/236877319-202a08e2-57f8-461e-bc26-aa27fbdcbbf3.JPG)
+
+![Slide2](https://user-images.githubusercontent.com/38886989/236877337-a5ac9ca9-4888-4406-b617-af6712a530af.JPG)
 
 
 
