@@ -286,7 +286,7 @@ a simple scenario of our architecture would be as follows:
 |:------: |:----------:|:----------------:|
 ||Tarek Ali| 4 days| 
 ||Anh Nguyen Hoang|2 days| 
-||Anh Nguyen Hoang|none| 
+||Tram Nguyen|none| 
 |||| 
 |||| 
 |||| 
