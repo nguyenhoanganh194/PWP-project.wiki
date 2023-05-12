@@ -73,6 +73,7 @@ For the client application:
 Provide offline capabilities: allow users to access their favorite music and playlists even when they are not connected to the internet by using local storage to store data on the user's device and synchronize it when they reconnect to the internet.
 
 Integare social Integration features: allow users to share their favorite songs and playlists with their friends and followers on social media platforms like Twitter, Facebook, and Instagram.
+
 ---
 
 ## Lessons learnt
@@ -147,6 +148,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 
 :pencil2: My writing documentation skill has upgraded to a new level after finishing the course, which is a big benefit.
+
 ---
 
 ## Resources allocation
