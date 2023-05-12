@@ -256,6 +256,7 @@ Only user resource has authentication. This is to ensure that only those who hav
 |:------: |:----------:|:----------------:|
 ||Anh Nguyen Hoang|2 days| 
 ||Tarek Ali|10 hours| 
+||Tram Nguyen|1 day| 
 |||| 
 |||| 
 
