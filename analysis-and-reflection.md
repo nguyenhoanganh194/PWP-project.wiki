@@ -95,6 +95,8 @@ I also learned about flask, pytest, wrapper, converter,...
 
 one thing i would have done differently is adding more attributes to the database models because it would make a room for developing better clients with more functionalities. 
 
+
+:pencil2: 
 Learning about HATEOAS, and by implementing it, client can navigate the API in a more intuitive and flexible manner, without the need for prior knowledge of the API's structure. Beside, designing API include hyperlinks to related resources made me know more about how to improve the discoverability and navigation of the API. 
 
 ---
@@ -139,6 +141,8 @@ Make sincere comments about the course. How this course could be improved? What 
 ---
 
 :pencil2: I think this course teach me a lot of things. And I believe the knowledge from this course can help me in the industry. About the exercises, I believed this is the great part of the course. You can do the homework yourself and get results immediately without needing help from the teacher.
+
+
 :pencil2: My writing documentation skill has upgraded to a new level after finishing the course, which is a big benefit.
 ---
 
