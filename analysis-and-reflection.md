@@ -66,6 +66,9 @@ For the client application:
 
 * I can work on enhancing the user experience because as i started working i didn't fully have a clear idea on how i will make use of the resources i have but now i understand better so i can make the user experience more smooth.
 * The auxiliary service generates recommendations based only on artist names and from a pre populated data sheet, which is not very effecient. using a machine learning approach and larger data set can yield better results
+* Caching can significantly improve the API's performance by reducing the number of requests made by clients. Responses can be cached at various levels, such as the client, and maybe intermediary proxies.
+* Advanced sorting and filtering (Sorting and filtering can be implemented using query parameters such as sort and filter). This would allow clients to query the API for specific subsets of data based on various criteria. For example, clients could filter tracks by genre, artist, or release date. Clients could also sort tracks by popularity, length, or release date. These features would allow clients to build more sophisticated applications that can provide more targeted recommendations to users.
+* Include feedback mechanisms that allow users to report issues and suggest improvements.
 
 ---
 
@@ -92,6 +95,7 @@ I also learned about flask, pytest, wrapper, converter,...
 
 one thing i would have done differently is adding more attributes to the database models because it would make a room for developing better clients with more functionalities. 
 
+Learning about HATEOAS, and by implementing it, client can navigate the API in a more intuitive and flexible manner, without the need for prior knowledge of the API's structure. Beside, designing API include hyperlinks to related resources made me know more about how to improve the discoverability and navigation of the API. 
 
 ---
 
@@ -135,7 +139,7 @@ Make sincere comments about the course. How this course could be improved? What 
 ---
 
 :pencil2: I think this course teach me a lot of things. And I believe the knowledge from this course can help me in the industry. About the exercises, I believed this is the great part of the course. You can do the homework yourself and get results immediately without needing help from the teacher.
-
+:pencil2: My writing documentation skill has upgraded to a new level after finishing the course, which is a big benefit.
 ---
 
 ## Resources allocation
@@ -143,6 +147,7 @@ Make sincere comments about the course. How this course could be improved? What 
 |:------: |:----------:|:----------------:|
 ||Anh Nguyen| 1 hour| 
 ||Tarek Ali| 1 hour| 
+||Tram Nguyen| 1 hour| 
 |||| 
 |||| 
 |||| 
