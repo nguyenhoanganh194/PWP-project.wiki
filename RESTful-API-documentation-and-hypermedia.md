@@ -130,5 +130,6 @@ To achieve connectedness, every resource in API has API documentation. They can 
 |:------: |:----------:|:----------------:|
 ||Anh Nguyen Hoang| 2 day| 
 ||Tarek Ali|15 hours| 
+||Tram Nguyen|1 day| 
 |||| 
 |||| 
