@@ -70,6 +70,9 @@ For the client application:
 * Advanced sorting and filtering (Sorting and filtering can be implemented using query parameters such as sort and filter). This would allow clients to query the API for specific subsets of data based on various criteria. For example, clients could filter tracks by genre, artist, or release date. Clients could also sort tracks by popularity, length, or release date. These features would allow clients to build more sophisticated applications that can provide more targeted recommendations to users.
 * Include feedback mechanisms that allow users to report issues and suggest improvements.
 
+Provide offline capabilities: allow users to access their favorite music and playlists even when they are not connected to the internet by using local storage to store data on the user's device and synchronize it when they reconnect to the internet.
+
+Integare social Integration features: allow users to share their favorite songs and playlists with their friends and followers on social media platforms like Twitter, Facebook, and Instagram.
 ---
 
 ## Lessons learnt
