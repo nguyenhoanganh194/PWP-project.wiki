@@ -193,7 +193,7 @@ Draw backs points :
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 ||Anh Nguyen| 1 hour| 
-||Tarek Ali| 1 hour| 
+||Tarek Ali| 3 hours| 
 ||Tram Nguyen| 1 hour| 
 |||| 
 |||| 
