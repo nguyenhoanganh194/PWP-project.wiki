@@ -112,9 +112,11 @@ other than the expected course outcome such as REST API principles, using the HT
 
 there are multiple things I think I would have changed if I started the project again such as 
 
-* 
-:pencil2: 
-Learning about HATEOAS, and by implementing it, client can navigate the API in a more intuitive and flexible manner, without the need for prior knowledge of the API's structure. Beside, designing API include hyperlinks to related resources made me know more about how to improve the discoverability and navigation of the API. 
+* Fully implementing HATEOAS, so the client can navigate the API in a more intuitive and flexible manner, without the need for prior knowledge of the API's structure to improve the discoverability and navigation of the API. 
+* Changing the structure of the client to send requests using javascript AJAX and not fully relying on the python backend
+* Adapting a different workflow than the linear progress structure for the client 
+* Adding More resources, and even adding more attributes to the resources implemented because after finishing the course you already realize that once you figure out how one resource works, it is considerably easy to start adding more. 
+* Allocating more time to integrating some more Distributed systems concepts to the project such as using some event streaming platform as Kafka to store and retrieve all the user session information instead of using flask sessions, and implementing some containerization to the client using docker instead of using requirements files for python and virtual environments.
 
 ---
 
@@ -137,7 +139,21 @@ Comment where you encountered the main difficulties while doing your project wor
 
 :pencil2: 
 
-Although that sort of goes against the course philosophy but personally i don't think that hyper media controls are always a good strategy to follow while developing your client, i think they are extremely helpful in automated clients but in other cases using hard coded URIs can be more convenient and even faster. 
+# The main difficulties
+
+* Making full use of the hypermedia controls using the client and consuming no hardcoded URIs was a bit confusing in the beginning 
+* Building the relationships between different DB models as a bit confusing 
+* Designing the resources needed correctly and the proper responses for different HTTP requests 
+* Although that sort of goes against the course philosophy but personally i don't think that hyper media controls are always a good strategy to follow while developing your client, i think they are extremely helpful in automated clients but in other cases using hard coded URIs can be more convenient and even faster. 
+* writing test scripts that has high coverage was a but challenging
+* the Strict linting requirements were challenging because some of the examples used in the exercises when directly replicated in the project resulted in some linting warning ( a quick example would be using the letter "s" as a session variable where pylinter would usually throw an error for that naming convention)
+
+# The points facilitated by the course content 
+one major advantage of the course was the exercises, a lot of the content implemented in the exercises was directly applicable to the course in a very easy fashion such as:
+* Writing the documentation for the API using OpenAPI documentation 
+* Implementing hypermedia using Mason was very straight forward and the base class provided was very helpful (didn't need to even modify any part of it for the service) 
+* The data base and the API implementation were very straight forward the same as the exercises
+* one extra advantage that we got lucky with was that the course already had the mumeta example which was a bit similar to our project and we could draw some inspiration from that. 
 
 ---
 
@@ -157,7 +173,10 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: I think this course teach me a lot of things. And I believe the knowledge from this course can help me in the industry. About the exercises, I believed this is the great part of the course. You can do the homework yourself and get results immediately without needing help from the teacher.
+Positive points :
+* 
+
+I think this course teach me a lot of things. And I believe the knowledge from this course can help me in the industry. About the exercises, I believed this is the great part of the course. You can do the homework yourself and get results immediately without needing help from the teacher.
 
 
 :pencil2: My writing documentation skill has upgraded to a new level after finishing the course, which is a big benefit.
