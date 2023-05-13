@@ -56,13 +56,18 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 :pencil2: 
-For resources, I personally think that I can further improve it by extent the resources and creating more resources.
+
+# RESTful API improvements
+
+* Adding more resources to the API 
+* Adding more attributes to different data base models will enrich the API and extend the range of capabilities possible by the client 
 
 For example: Each track can have a rating, comments from other users, and link to download. Playlists can also have ratings and comments. 
 
-For security, for now, I only implement authorization for user resource. I think that I should implement it for other resources such as playlists, tracks, playlist tracks,...
+* adding more advanced security
+for now, we only implemented authorization for user resource. we should implement it for other resources such as playlists, tracks, playlist tracks,...
 
-For the client application: 
+# Client Application improvements: 
 
 * I can work on enhancing the user experience because as i started working i didn't fully have a clear idea on how i will make use of the resources i have but now i understand better so i can make the user experience more smooth.
 * The auxiliary service generates recommendations based only on artist names and from a pre populated data sheet, which is not very effecient. using a machine learning approach and larger data set can yield better results
@@ -93,13 +98,21 @@ Discuss in this section the things that you would have done differently if you s
 
 
 :pencil2: 
-I learned about the REST API principles: How to make it simple, use the HTTP verbs correctly, how to make meaningful URLs, consistent data formats, authentication and caching data. This help me further understand how other REST API application work and can build one for myself.
-
-I also learned about flask, pytest, wrapper, converter,...
-
-one thing i would have done differently is adding more attributes to the database models because it would make a room for developing better clients with more functionalities. 
 
 
+# lessons learned 
+
+other than the expected course outcome such as REST API principles, using the HTTP verbs correctly, how to make meaningful URLs, and consistent data formats. some things needed some extra effort to fully understand and utilize during the project such as:
+
+* How authentication works and how to add proper security layers to your resources.
+* How to make full use of hypermedia and understand the state diagrams and using state transitions carefully
+* How to use HTTP requests to combine different components together
+
+# Things i would change 
+
+there are multiple things I think I would have changed if I started the project again such as 
+
+* 
 :pencil2: 
 Learning about HATEOAS, and by implementing it, client can navigate the API in a more intuitive and flexible manner, without the need for prior knowledge of the API's structure. Beside, designing API include hyperlinks to related resources made me know more about how to improve the discoverability and navigation of the API. 
 
