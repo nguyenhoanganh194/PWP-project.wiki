@@ -174,12 +174,18 @@ Make sincere comments about the course. How this course could be improved? What 
 ---
 
 Positive points :
-* 
+* the exercises were perfectly designed, and the automacy of the grading was really helpful, the comments provided by the checker were really helpful to debug the error  
+* the continous feed back through meetings was really helpful for directing the project correctly
+* the assessment criteria it self is good, it distributes the points fairly and overs all the possible aspects
+* the chance to fix and modify your work before the final deadline is a great option. 
 
-I think this course teach me a lot of things. And I believe the knowledge from this course can help me in the industry. About the exercises, I believed this is the great part of the course. You can do the homework yourself and get results immediately without needing help from the teacher.
+Draw backs points :
+* one drawback about the exercises is that they mostly have to build up on previous ones so for example if you are completely stuck at some question, it is not feasible to continue other exercises because you need to build on the same code (this seems justified and i understand it is important to build and continue your work but sometimes it is more discouraging than helpful)
+* most of the course was self study or help sessions, some pre-recorded exercise sessions that go through questions explaining them would be nice. 
+* the assessment was a bit strict in some areas considering how time consuming the course is which makes it slightly harder to get a good grade compared to other course
+* in my opinion the course can be split into two seperate courses (regular and advanced) one for each period because personally i didn't feel comfortable with the two period timeline. 
 
 
-:pencil2: My writing documentation skill has upgraded to a new level after finishing the course, which is a big benefit.
 
 ---
 
